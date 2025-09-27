@@ -1,0 +1,17 @@
+/* Reusable utility classes */
+.btn-primary {
+  @apply inline-flex items-center px-5 py-2 rounded-xl bg-sky-500 hover:bg-sky-600 text-white font-semibold shadow transition;
+}
+
+.glass-tile {
+  @apply bg-white/10 backdrop-blur-lg border border-white/10 rounded-2xl p-6 flex flex-col items-center justify-center shadow hover:bg-white/20 transition;
+}
+
+.tile-icon {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.tile-title {
+  @apply font-medium text-sm text-slate-100 text-center;
+}
